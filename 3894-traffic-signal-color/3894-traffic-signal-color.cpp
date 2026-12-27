@@ -9,7 +9,5 @@ public:
             return "Red";
         else
             return "Invalid";
-
-        return "";
     }
 };
